@@ -1,0 +1,200 @@
+{
+  "split": "eval",
+  "seeds": [
+    101,
+    211,
+    307,
+    401
+  ],
+  "starts_per_seed": 256,
+  "horizon": 3,
+  "actions": [
+    -2.0,
+    -1.0,
+    0.0,
+    1.0,
+    2.0
+  ],
+  "summaries": [
+    {
+      "width": 0.05,
+      "condition": "heldout_mixed",
+      "starts": 1024,
+      "mean_cost": {
+        "fixed": 4.814474834748263,
+        "hedge_replan": 4.814408458757803,
+        "anticipate_replan": 4.81441220918057
+      },
+      "primary_delta": -3.7504227667642333e-06,
+      "paired_wins": 2,
+      "paired_losses": 3,
+      "paired_ties": 1019,
+      "wins_vs_fixed": 30,
+      "seed_mean_deltas": {
+        "101": 0.0,
+        "211": -1.3434236623554728e-06,
+        "307": -1.358784629381998e-06,
+        "401": -1.2299482775319462e-05
+      },
+      "scenario_mean_regret": {
+        "fixed": 0.0009693458954927296,
+        "hedge_replan": 0.000902969905032747,
+        "anticipate_replan": 0.0009067203277995112
+      },
+      "unseen_bin_fraction": {
+        "hedge_replan": 0.2177734375,
+        "anticipate_replan": 0.2177734375
+      }
+    },
+    {
+      "width": 0.05,
+      "condition": "in_support",
+      "starts": 1024,
+      "mean_cost": {
+        "fixed": 4.895258268081114,
+        "hedge_replan": 4.894949704152091,
+        "anticipate_replan": 4.89494496194726
+      },
+      "primary_delta": 4.742204830296258e-06,
+      "paired_wins": 5,
+      "paired_losses": 0,
+      "paired_ties": 1019,
+      "wins_vs_fixed": 76,
+      "seed_mean_deltas": {
+        "101": 0.0,
+        "211": 1.5516201977413342e-06,
+        "307": 1.2013809726338194e-05,
+        "401": 5.403389397105505e-06
+      },
+      "scenario_mean_regret": {
+        "fixed": 0.0010817668375710495,
+        "hedge_replan": 0.0005413899819108765,
+        "anticipate_replan": 0.0005373240350207781
+      },
+      "unseen_bin_fraction": {
+        "hedge_replan": 0.0,
+        "anticipate_replan": 0.0
+      }
+    },
+    {
+      "width": 0.25,
+      "condition": "heldout_mixed",
+      "starts": 1024,
+      "mean_cost": {
+        "fixed": 4.814474834748263,
+        "hedge_replan": 4.814499174731544,
+        "anticipate_replan": 4.8145037168407026
+      },
+      "primary_delta": -4.542109158617731e-06,
+      "paired_wins": 0,
+      "paired_losses": 2,
+      "paired_ties": 1022,
+      "wins_vs_fixed": 12,
+      "seed_mean_deltas": {
+        "101": 0.0,
+        "211": 0.0,
+        "307": -4.144034743611613e-06,
+        "401": -1.402440189085931e-05
+      },
+      "scenario_mean_regret": {
+        "fixed": 0.0009693458954927296,
+        "hedge_replan": 0.000993685878774213,
+        "anticipate_replan": 0.0009982279879328306
+      },
+      "unseen_bin_fraction": {
+        "hedge_replan": 0.0146484375,
+        "anticipate_replan": 0.0146484375
+      }
+    },
+    {
+      "width": 0.25,
+      "condition": "in_support",
+      "starts": 1024,
+      "mean_cost": {
+        "fixed": 4.895258268081114,
+        "hedge_replan": 4.895133659799733,
+        "anticipate_replan": 4.8951290861448635
+      },
+      "primary_delta": 4.573654869527233e-06,
+      "paired_wins": 2,
+      "paired_losses": 0,
+      "paired_ties": 1022,
+      "wins_vs_fixed": 29,
+      "seed_mean_deltas": {
+        "101": 0.0,
+        "211": 0.0,
+        "307": 8.278338713501777e-06,
+        "401": 1.0016280764607154e-05
+      },
+      "scenario_mean_regret": {
+        "fixed": 0.0010817668375710495,
+        "hedge_replan": 0.0008914899148111413,
+        "anticipate_replan": 0.0008890685133800554
+      },
+      "unseen_bin_fraction": {
+        "hedge_replan": 0.0,
+        "anticipate_replan": 0.0
+      }
+    },
+    {
+      "width": 1.0,
+      "condition": "heldout_mixed",
+      "starts": 1024,
+      "mean_cost": {
+        "fixed": 4.814474834748263,
+        "hedge_replan": 4.814453971986335,
+        "anticipate_replan": 4.814453971986335
+      },
+      "primary_delta": 0.0,
+      "paired_wins": 0,
+      "paired_losses": 0,
+      "paired_ties": 1024,
+      "wins_vs_fixed": 4,
+      "seed_mean_deltas": {
+        "101": 0.0,
+        "211": 0.0,
+        "307": 0.0,
+        "401": 0.0
+      },
+      "scenario_mean_regret": {
+        "fixed": 0.0009693458954927296,
+        "hedge_replan": 0.0009484831335653876,
+        "anticipate_replan": 0.0009484831335653876
+      },
+      "unseen_bin_fraction": {
+        "hedge_replan": 0.0078125,
+        "anticipate_replan": 0.0078125
+      }
+    },
+    {
+      "width": 1.0,
+      "condition": "in_support",
+      "starts": 1024,
+      "mean_cost": {
+        "fixed": 4.895258268081114,
+        "hedge_replan": 4.895239438427357,
+        "anticipate_replan": 4.895239438427357
+      },
+      "primary_delta": 0.0,
+      "paired_wins": 0,
+      "paired_losses": 0,
+      "paired_ties": 1024,
+      "wins_vs_fixed": 5,
+      "seed_mean_deltas": {
+        "101": 0.0,
+        "211": 0.0,
+        "307": 0.0,
+        "401": 0.0
+      },
+      "scenario_mean_regret": {
+        "fixed": 0.0010817668375710495,
+        "hedge_replan": 0.0010148902664800512,
+        "anticipate_replan": 0.0010148902664800512
+      },
+      "unseen_bin_fraction": {
+        "hedge_replan": 0.0,
+        "anticipate_replan": 0.0
+      }
+    }
+  ]
+}

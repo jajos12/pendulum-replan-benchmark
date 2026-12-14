@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" role="img" aria-labelledby="title desc">
+<title id="title">Does anticipating replanning improve on ordinary replanning?</title>
+<desc id="desc">Paired wins, ties, and losses by sensor bin width and true dynamics.</desc>
+<rect width="920" height="440" fill="#fff"/>
+<g font-family="sans-serif">
+<text x="28" y="43" font-size="24" font-weight="bold" fill="#182235">Anticipating the replan vs. ordinary replanning</text>
+<text x="28" y="72" font-size="14" fill="#4b5563">Paired outcomes by velocity bin width. Both planners get the same observation.</text>
+<rect x="28" y="97" width="14" height="14" fill="#12645c"/>
+<text x="48" y="109" font-size="14" fill="#182235">Win</text>
+<rect x="126" y="97" width="14" height="14" fill="#d8dfe7"/>
+<text x="146" y="109" font-size="14" fill="#182235">Tie</text>
+<rect x="215" y="97" width="14" height="14" fill="#9c312b"/>
+<text x="235" y="109" font-size="14" fill="#182235">Loss</text>
+<text x="28" y="156" font-size="18" font-weight="bold" fill="#182235">Nominal worst case</text>
+<text x="28" y="189" font-size="14" fill="#182235">0.05 rad/s</text>
+<rect x="28.0000" y="198" width="1.9141" height="16" fill="#12645c"/>
+<rect x="29.9141" y="198" width="390.0859" height="16" fill="#d8dfe7"/>
+<rect x="420.0000" y="198" width="0.0000" height="16" fill="#9c312b"/>
+<text x="28" y="232" font-size="13" fill="#4b5563">5 wins / 1019 ties / 0 losses</text>
+<text x="28" y="259" font-size="14" fill="#182235">0.25 rad/s</text>
+<rect x="28.0000" y="268" width="0.7656" height="16" fill="#12645c"/>
+<rect x="28.7656" y="268" width="391.2344" height="16" fill="#d8dfe7"/>
+<rect x="420.0000" y="268" width="0.0000" height="16" fill="#9c312b"/>
+<text x="28" y="302" font-size="13" fill="#4b5563">2 wins / 1022 ties / 0 losses</text>
+<text x="28" y="329" font-size="14" fill="#182235">1.00 rad/s</text>
+<rect x="28.0000" y="338" width="0.0000" height="16" fill="#12645c"/>
+<rect x="28.0000" y="338" width="392.0000" height="16" fill="#d8dfe7"/>
+<rect x="420.0000" y="338" width="0.0000" height="16" fill="#9c312b"/>
+<text x="28" y="372" font-size="13" fill="#4b5563">0 wins / 1024 ties / 0 losses</text>
+<text x="483" y="156" font-size="18" font-weight="bold" fill="#182235">Off-model mixed friction</text>
+<text x="483" y="189" font-size="14" fill="#182235">0.05 rad/s</text>
+<rect x="483.0000" y="198" width="0.7656" height="16" fill="#12645c"/>
+<rect x="483.7656" y="198" width="390.0859" height="16" fill="#d8dfe7"/>
+<rect x="873.8516" y="198" width="1.1484" height="16" fill="#9c312b"/>
+<text x="483" y="232" font-size="13" fill="#4b5563">2 wins / 1019 ties / 3 losses</text>
+<text x="483" y="259" font-size="14" fill="#182235">0.25 rad/s</text>
+<rect x="483.0000" y="268" width="0.0000" height="16" fill="#12645c"/>
+<rect x="483.0000" y="268" width="391.2344" height="16" fill="#d8dfe7"/>
+<rect x="874.2344" y="268" width="0.7656" height="16" fill="#9c312b"/>
+<text x="483" y="302" font-size="13" fill="#4b5563">0 wins / 1022 ties / 2 losses</text>
+<text x="483" y="329" font-size="14" fill="#182235">1.00 rad/s</text>
+<rect x="483.0000" y="338" width="0.0000" height="16" fill="#12645c"/>
+<rect x="483.0000" y="338" width="392.0000" height="16" fill="#d8dfe7"/>
+<rect x="875.0000" y="338" width="0.0000" height="16" fill="#9c312b"/>
+<text x="483" y="372" font-size="13" fill="#4b5563">0 wins / 1024 ties / 0 losses</text>
+<text x="28" y="419" font-size="13" fill="#4b5563">Win = lower realized objective at the same start. Synthetic experiment, not a physical-control result.</text>
+</g></svg>
