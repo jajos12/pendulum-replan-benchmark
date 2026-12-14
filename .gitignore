@@ -3,3 +3,5 @@ __pycache__/
 rerun/
 dev-results/
 results/trials.csv
+scaled-rerun/
+results/scale/primary_pairs.csv

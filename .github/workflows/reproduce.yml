@@ -10,6 +10,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: python -m pip install -r requirements-scale.txt
       - run: python -m unittest -v
       - run: python benchmark.py --split eval --output rerun
       - run: python check_results.py results/summary.json rerun/summary.json
+      - run: python scale_study.py --output scaled-rerun
+      - run: python check_results.py results/scale/summary.json scaled-rerun/summary.json

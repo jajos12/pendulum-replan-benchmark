@@ -2,6 +2,10 @@
  
 A reproducible, CPU-only pendulum benchmark that separates **the benefit of replanning** from **the benefit of anticipating that replan when choosing the first action**. The two replanning methods get exactly one observation of the same type and precision. The comparison does not test learned models or show that any controller is safe on hardware.
 
+## New: scaled study
+
+The [scaled study](SCALE_REPORT.md) compares the three policies over 4,096 starts and 196,608 matched cases, varying horizon, observation noise, and friction mismatch. At its primary setting, the anticipatory policy won in 177 nominal starts against a fixed plan but only one against the matched replanning baseline. The small original study is retained below.
+
 ## Result
 
 At the primary sensor resolution (**0.25 rad/s**, 1,024 paired starts):

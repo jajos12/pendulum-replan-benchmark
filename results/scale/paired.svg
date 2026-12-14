@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="645" viewBox="0 0 1140 645" role="img" aria-labelledby="title desc">
+<title id="title">Anticipatory minus ordinary replanning: paired wins and losses</title>
+<desc id="desc">At all twelve horizon and sensor settings, the figure counts paired wins and losses separately for three truth groups. Each row has 4,096 starts.</desc>
+<rect width="1140" height="645" fill="#fff"/>
+<g font-family="sans-serif" fill="#172e43">
+<text x="32" y="42" font-size="25" font-weight="bold">Does planning ahead for a replan help?</text>
+<text x="32" y="69" font-size="14">Paired starts where choosing the first action anticipatorily changes the realized expected cost. Ties omitted.</text>
+<rect x="32" y="86" width="14" height="12" fill="#b34841"/><text x="52" y="97" font-size="13">Worse than ordinary replan</text>
+<rect x="254" y="86" width="14" height="12" fill="#267366"/><text x="274" y="97" font-size="13">Better than ordinary replan</text>
+<text x="32" y="140" font-size="13" font-weight="bold">Horizon · bin · noise</text>
+<text x="32" y="171" font-size="13">3 · 0.10 rad/s · 0%</text>
+<text x="340" y="140" font-size="15" text-anchor="middle" font-weight="bold">Nominal mixture</text>
+<line x1="230" x2="450" y1="167" y2="167" stroke="#e2e7eb"/>
+<line x1="340" x2="340" y1="160" y2="174" stroke="#8797a4"/>
+<text x="640" y="140" font-size="15" text-anchor="middle" font-weight="bold">Mixed friction</text>
+<line x1="530" x2="750" y1="167" y2="167" stroke="#e2e7eb"/>
+<line x1="640" x2="640" y1="160" y2="174" stroke="#8797a4"/>
+<text x="940" y="140" font-size="15" text-anchor="middle" font-weight="bold">Stronger mixed friction</text>
+<line x1="830" x2="1050" y1="167" y2="167" stroke="#e2e7eb"/>
+<line x1="940" x2="940" y1="160" y2="174" stroke="#8797a4"/>
+<text x="32" y="207" font-size="13">3 · 0.10 rad/s · 30%</text>
+<line x1="230" x2="450" y1="203" y2="203" stroke="#e2e7eb"/>
+<line x1="340" x2="340" y1="196" y2="210" stroke="#8797a4"/>
+<line x1="530" x2="750" y1="203" y2="203" stroke="#e2e7eb"/>
+<line x1="640" x2="640" y1="196" y2="210" stroke="#8797a4"/>
+<line x1="830" x2="1050" y1="203" y2="203" stroke="#e2e7eb"/>
+<line x1="940" x2="940" y1="196" y2="210" stroke="#8797a4"/>
+<text x="32" y="243" font-size="13">3 · 0.40 rad/s · 0%</text>
+<line x1="230" x2="450" y1="239" y2="239" stroke="#e2e7eb"/>
+<line x1="340" x2="340" y1="232" y2="246" stroke="#8797a4"/>
+<rect x="340.000" y="233" width="1.818" height="12" fill="#267366"/>
+<text x="348.818" y="243" text-anchor="start" font-size="11">1</text>
+<line x1="530" x2="750" y1="239" y2="239" stroke="#e2e7eb"/>
+<line x1="640" x2="640" y1="232" y2="246" stroke="#8797a4"/>
+<rect x="638.182" y="233" width="1.818" height="12" fill="#b34841"/>
+<text x="631.182" y="243" text-anchor="end" font-size="11">1</text>
+<line x1="830" x2="1050" y1="239" y2="239" stroke="#e2e7eb"/>
+<line x1="940" x2="940" y1="232" y2="246" stroke="#8797a4"/>
+<rect x="940.000" y="233" width="1.818" height="12" fill="#267366"/>
+<text x="948.818" y="243" text-anchor="start" font-size="11">1</text>
+<text x="32" y="279" font-size="13">3 · 0.40 rad/s · 30%</text>
+<line x1="230" x2="450" y1="275" y2="275" stroke="#e2e7eb"/>
+<line x1="340" x2="340" y1="268" y2="282" stroke="#8797a4"/>
+<line x1="530" x2="750" y1="275" y2="275" stroke="#e2e7eb"/>
+<line x1="640" x2="640" y1="268" y2="282" stroke="#8797a4"/>
+<line x1="830" x2="1050" y1="275" y2="275" stroke="#e2e7eb"/>
+<line x1="940" x2="940" y1="268" y2="282" stroke="#8797a4"/>
+<text x="32" y="315" font-size="13">5 · 0.10 rad/s · 0%</text>
+<line x1="230" x2="450" y1="311" y2="311" stroke="#e2e7eb"/>
+<line x1="340" x2="340" y1="304" y2="318" stroke="#8797a4"/>
+<rect x="340.000" y="305" width="29.091" height="12" fill="#267366"/>
+<text x="376.091" y="315" text-anchor="start" font-size="11">16</text>
+<line x1="530" x2="750" y1="311" y2="311" stroke="#e2e7eb"/>
+<line x1="640" x2="640" y1="304" y2="318" stroke="#8797a4"/>
+<rect x="629.091" y="305" width="10.909" height="12" fill="#b34841"/>
+<text x="622.091" y="315" text-anchor="end" font-size="11">6</text>
+<rect x="640.000" y="305" width="18.182" height="12" fill="#267366"/>
+<text x="665.182" y="315" text-anchor="start" font-size="11">10</text>
+<line x1="830" x2="1050" y1="311" y2="311" stroke="#e2e7eb"/>
+<line x1="940" x2="940" y1="304" y2="318" stroke="#8797a4"/>
+<rect x="932.727" y="305" width="7.273" height="12" fill="#b34841"/>
+<text x="925.727" y="315" text-anchor="end" font-size="11">4</text>
+<rect x="940.000" y="305" width="21.818" height="12" fill="#267366"/>
+<text x="968.818" y="315" text-anchor="start" font-size="11">12</text>
+<text x="32" y="351" font-size="13">5 · 0.10 rad/s · 30%</text>
+<line x1="230" x2="450" y1="347" y2="347" stroke="#e2e7eb"/>
+<line x1="340" x2="340" y1="340" y2="354" stroke="#8797a4"/>
+<rect x="340.000" y="341" width="18.182" height="12" fill="#267366"/>
+<text x="365.182" y="351" text-anchor="start" font-size="11">10</text>
+<line x1="530" x2="750" y1="347" y2="347" stroke="#e2e7eb"/>
+<line x1="640" x2="640" y1="340" y2="354" stroke="#8797a4"/>
+<rect x="630.909" y="341" width="9.091" height="12" fill="#b34841"/>
+<text x="623.909" y="351" text-anchor="end" font-size="11">5</text>
+<rect x="640.000" y="341" width="9.091" height="12" fill="#267366"/>
+<text x="656.091" y="351" text-anchor="start" font-size="11">5</text>
+<line x1="830" x2="1050" y1="347" y2="347" stroke="#e2e7eb"/>
+<line x1="940" x2="940" y1="340" y2="354" stroke="#8797a4"/>
+<rect x="930.909" y="341" width="9.091" height="12" fill="#b34841"/>
+<text x="923.909" y="351" text-anchor="end" font-size="11">5</text>
+<rect x="940.000" y="341" width="9.091" height="12" fill="#267366"/>
+<text x="956.091" y="351" text-anchor="start" font-size="11">5</text>
+<text x="32" y="387" font-size="13">5 · 0.40 rad/s · 0%</text>
+<line x1="230" x2="450" y1="383" y2="383" stroke="#e2e7eb"/>
+<line x1="340" x2="340" y1="376" y2="390" stroke="#8797a4"/>
+<rect x="340.000" y="377" width="5.455" height="12" fill="#267366"/>
+<text x="352.455" y="387" text-anchor="start" font-size="11">3</text>
+<line x1="530" x2="750" y1="383" y2="383" stroke="#e2e7eb"/>
+<line x1="640" x2="640" y1="376" y2="390" stroke="#8797a4"/>
+<rect x="638.182" y="377" width="1.818" height="12" fill="#b34841"/>
+<text x="631.182" y="387" text-anchor="end" font-size="11">1</text>
+<rect x="640.000" y="377" width="3.636" height="12" fill="#267366"/>
+<text x="650.636" y="387" text-anchor="start" font-size="11">2</text>
+<line x1="830" x2="1050" y1="383" y2="383" stroke="#e2e7eb"/>
+<line x1="940" x2="940" y1="376" y2="390" stroke="#8797a4"/>
+<rect x="938.182" y="377" width="1.818" height="12" fill="#b34841"/>
+<text x="931.182" y="387" text-anchor="end" font-size="11">1</text>
+<rect x="940.000" y="377" width="3.636" height="12" fill="#267366"/>
+<text x="950.636" y="387" text-anchor="start" font-size="11">2</text>
+<rect x="23" y="405" width="1081" height="29" rx="4" fill="#edf3f8"/>
+<text x="32" y="423" font-size="13">5 · 0.40 rad/s · 30%</text>
+<line x1="230" x2="450" y1="419" y2="419" stroke="#e2e7eb"/>
+<line x1="340" x2="340" y1="412" y2="426" stroke="#8797a4"/>
+<rect x="340.000" y="413" width="1.818" height="12" fill="#267366"/>
+<text x="348.818" y="423" text-anchor="start" font-size="11">1</text>
+<line x1="530" x2="750" y1="419" y2="419" stroke="#e2e7eb"/>
+<line x1="640" x2="640" y1="412" y2="426" stroke="#8797a4"/>
+<rect x="640.000" y="413" width="1.818" height="12" fill="#267366"/>
+<text x="648.818" y="423" text-anchor="start" font-size="11">1</text>
+<line x1="830" x2="1050" y1="419" y2="419" stroke="#e2e7eb"/>
+<line x1="940" x2="940" y1="412" y2="426" stroke="#8797a4"/>
+<rect x="940.000" y="413" width="1.818" height="12" fill="#267366"/>
+<text x="948.818" y="423" text-anchor="start" font-size="11">1</text>
+<text x="32" y="459" font-size="13">7 · 0.10 rad/s · 0%</text>
+<line x1="230" x2="450" y1="455" y2="455" stroke="#e2e7eb"/>
+<line x1="340" x2="340" y1="448" y2="462" stroke="#8797a4"/>
+<rect x="340.000" y="449" width="100.000" height="12" fill="#267366"/>
+<text x="447.000" y="459" text-anchor="start" font-size="11">55</text>
+<line x1="530" x2="750" y1="455" y2="455" stroke="#e2e7eb"/>
+<line x1="640" x2="640" y1="448" y2="462" stroke="#8797a4"/>
+<rect x="580.000" y="449" width="60.000" height="12" fill="#b34841"/>
+<text x="573.000" y="459" text-anchor="end" font-size="11">33</text>
+<rect x="640.000" y="449" width="40.000" height="12" fill="#267366"/>
+<text x="687.000" y="459" text-anchor="start" font-size="11">22</text>
+<line x1="830" x2="1050" y1="455" y2="455" stroke="#e2e7eb"/>
+<line x1="940" x2="940" y1="448" y2="462" stroke="#8797a4"/>
+<rect x="894.545" y="449" width="45.455" height="12" fill="#b34841"/>
+<text x="887.545" y="459" text-anchor="end" font-size="11">25</text>
+<rect x="940.000" y="449" width="54.545" height="12" fill="#267366"/>
+<text x="1001.545" y="459" text-anchor="start" font-size="11">30</text>
+<text x="32" y="495" font-size="13">7 · 0.10 rad/s · 30%</text>
+<line x1="230" x2="450" y1="491" y2="491" stroke="#e2e7eb"/>
+<line x1="340" x2="340" y1="484" y2="498" stroke="#8797a4"/>
+<rect x="340.000" y="485" width="41.818" height="12" fill="#267366"/>
+<text x="388.818" y="495" text-anchor="start" font-size="11">23</text>
+<line x1="530" x2="750" y1="491" y2="491" stroke="#e2e7eb"/>
+<line x1="640" x2="640" y1="484" y2="498" stroke="#8797a4"/>
+<rect x="620.000" y="485" width="20.000" height="12" fill="#b34841"/>
+<text x="613.000" y="495" text-anchor="end" font-size="11">11</text>
+<rect x="640.000" y="485" width="21.818" height="12" fill="#267366"/>
+<text x="668.818" y="495" text-anchor="start" font-size="11">12</text>
+<line x1="830" x2="1050" y1="491" y2="491" stroke="#e2e7eb"/>
+<line x1="940" x2="940" y1="484" y2="498" stroke="#8797a4"/>
+<rect x="930.909" y="485" width="9.091" height="12" fill="#b34841"/>
+<text x="923.909" y="495" text-anchor="end" font-size="11">5</text>
+<rect x="940.000" y="485" width="32.727" height="12" fill="#267366"/>
+<text x="979.727" y="495" text-anchor="start" font-size="11">18</text>
+<text x="32" y="531" font-size="13">7 · 0.40 rad/s · 0%</text>
+<line x1="230" x2="450" y1="527" y2="527" stroke="#e2e7eb"/>
+<line x1="340" x2="340" y1="520" y2="534" stroke="#8797a4"/>
+<rect x="340.000" y="521" width="43.636" height="12" fill="#267366"/>
+<text x="390.636" y="531" text-anchor="start" font-size="11">24</text>
+<line x1="530" x2="750" y1="527" y2="527" stroke="#e2e7eb"/>
+<line x1="640" x2="640" y1="520" y2="534" stroke="#8797a4"/>
+<rect x="620.000" y="521" width="20.000" height="12" fill="#b34841"/>
+<text x="613.000" y="531" text-anchor="end" font-size="11">11</text>
+<rect x="640.000" y="521" width="23.636" height="12" fill="#267366"/>
+<text x="670.636" y="531" text-anchor="start" font-size="11">13</text>
+<line x1="830" x2="1050" y1="527" y2="527" stroke="#e2e7eb"/>
+<line x1="940" x2="940" y1="520" y2="534" stroke="#8797a4"/>
+<rect x="938.182" y="521" width="1.818" height="12" fill="#b34841"/>
+<text x="931.182" y="531" text-anchor="end" font-size="11">1</text>
+<rect x="940.000" y="521" width="41.818" height="12" fill="#267366"/>
+<text x="988.818" y="531" text-anchor="start" font-size="11">23</text>
+<text x="32" y="567" font-size="13">7 · 0.40 rad/s · 30%</text>
+<line x1="230" x2="450" y1="563" y2="563" stroke="#e2e7eb"/>
+<line x1="340" x2="340" y1="556" y2="570" stroke="#8797a4"/>
+<rect x="340.000" y="557" width="16.364" height="12" fill="#267366"/>
+<text x="363.364" y="567" text-anchor="start" font-size="11">9</text>
+<line x1="530" x2="750" y1="563" y2="563" stroke="#e2e7eb"/>
+<line x1="640" x2="640" y1="556" y2="570" stroke="#8797a4"/>
+<rect x="630.909" y="557" width="9.091" height="12" fill="#b34841"/>
+<text x="623.909" y="567" text-anchor="end" font-size="11">5</text>
+<rect x="640.000" y="557" width="7.273" height="12" fill="#267366"/>
+<text x="654.273" y="567" text-anchor="start" font-size="11">4</text>
+<line x1="830" x2="1050" y1="563" y2="563" stroke="#e2e7eb"/>
+<line x1="940" x2="940" y1="556" y2="570" stroke="#8797a4"/>
+<rect x="938.182" y="557" width="1.818" height="12" fill="#b34841"/>
+<text x="931.182" y="567" text-anchor="end" font-size="11">1</text>
+<rect x="940.000" y="557" width="14.545" height="12" fill="#267366"/>
+<text x="961.545" y="567" text-anchor="start" font-size="11">8</text>
+<text x="32" y="624" font-size="13">Shaded row: primary setting. Each row uses the same 4,096 starts. Bars count events, not their cost magnitude.</text>
+</g></svg>

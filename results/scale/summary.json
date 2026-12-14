@@ -1,0 +1,1038 @@
+{
+  "seeds": [
+    101,
+    211,
+    307,
+    401,
+    503,
+    601,
+    701,
+    809
+  ],
+  "starts_per_seed": 512,
+  "paired_truth_settings": 196608,
+  "primary": [
+    5,
+    0.4,
+    0.3
+  ],
+  "cells": [
+    {
+      "horizon": 3,
+      "width": 0.1,
+      "noise": 0.0,
+      "truth": "mixed",
+      "starts": 4096,
+      "fixed": 4.863690157843348,
+      "ordinary": 4.863784667476385,
+      "anticipatory": 4.863784667476385,
+      "delta": 0.0,
+      "ci95": null,
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "material_wins": 0,
+      "material_losses": 0,
+      "wins_vs_fixed": 55,
+      "oracle_regret": [
+        0.000470442306658688,
+        0.0005649519396951643,
+        0.0005649519396951643
+      ],
+      "unseen": [
+        0.05029296875,
+        0.05029296875
+      ],
+      "action_flips": 0
+    },
+    {
+      "horizon": 3,
+      "width": 0.1,
+      "noise": 0.0,
+      "truth": "nominal",
+      "starts": 4096,
+      "fixed": 4.895767335879383,
+      "ordinary": 4.8954207951487385,
+      "anticipatory": 4.8954207951487385,
+      "delta": 0.0,
+      "ci95": null,
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "material_wins": 0,
+      "material_losses": 0,
+      "wins_vs_fixed": 258,
+      "oracle_regret": [
+        0.000730511753250793,
+        0.00038397102260540376,
+        0.00038397102260540376
+      ],
+      "unseen": [
+        0.0,
+        0.0
+      ],
+      "action_flips": 0
+    },
+    {
+      "horizon": 3,
+      "width": 0.1,
+      "noise": 0.0,
+      "truth": "strong_mixed",
+      "starts": 4096,
+      "fixed": 4.707900583415872,
+      "ordinary": 4.707850150930418,
+      "anticipatory": 4.707850150930418,
+      "delta": 0.0,
+      "ci95": null,
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "material_wins": 0,
+      "material_losses": 0,
+      "wins_vs_fixed": 10,
+      "oracle_regret": [
+        0.028598717029812464,
+        0.028548284544359013,
+        0.028548284544359013
+      ],
+      "unseen": [
+        0.907470703125,
+        0.907470703125
+      ],
+      "action_flips": 0
+    },
+    {
+      "horizon": 3,
+      "width": 0.1,
+      "noise": 0.3,
+      "truth": "mixed",
+      "starts": 4096,
+      "fixed": 4.863690157843348,
+      "ordinary": 4.863730603226597,
+      "anticipatory": 4.863730603226597,
+      "delta": 0.0,
+      "ci95": null,
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "material_wins": 0,
+      "material_losses": 0,
+      "wins_vs_fixed": 66,
+      "oracle_regret": [
+        0.000470442306658688,
+        0.0005108876899079324,
+        0.0005108876899079324
+      ],
+      "unseen": [
+        0.006188964843749985,
+        0.006188964843749985
+      ],
+      "action_flips": 0
+    },
+    {
+      "horizon": 3,
+      "width": 0.1,
+      "noise": 0.3,
+      "truth": "nominal",
+      "starts": 4096,
+      "fixed": 4.895767335879383,
+      "ordinary": 4.895585854916181,
+      "anticipatory": 4.895585854916181,
+      "delta": 0.0,
+      "ci95": null,
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "material_wins": 0,
+      "material_losses": 0,
+      "wins_vs_fixed": 258,
+      "oracle_regret": [
+        0.000730511753250793,
+        0.0005490307900491622,
+        0.0005490307900491622
+      ],
+      "unseen": [
+        0.0,
+        0.0
+      ],
+      "action_flips": 0
+    },
+    {
+      "horizon": 3,
+      "width": 0.1,
+      "noise": 0.3,
+      "truth": "strong_mixed",
+      "starts": 4096,
+      "fixed": 4.707900583415872,
+      "ordinary": 4.707430566873132,
+      "anticipatory": 4.707430566873132,
+      "delta": 0.0,
+      "ci95": null,
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "material_wins": 0,
+      "material_losses": 0,
+      "wins_vs_fixed": 109,
+      "oracle_regret": [
+        0.028598717029812464,
+        0.028128700487072514,
+        0.028128700487072514
+      ],
+      "unseen": [
+        0.5949218749999826,
+        0.5949218749999826
+      ],
+      "action_flips": 0
+    },
+    {
+      "horizon": 3,
+      "width": 0.4,
+      "noise": 0.0,
+      "truth": "mixed",
+      "starts": 4096,
+      "fixed": 4.863690157843348,
+      "ordinary": 4.863712147688007,
+      "anticipatory": 4.863714172603596,
+      "delta": -2.024915589038078e-06,
+      "ci95": null,
+      "wins": 0,
+      "losses": 1,
+      "ties": 4095,
+      "material_wins": 0,
+      "material_losses": 1,
+      "wins_vs_fixed": 13,
+      "oracle_regret": [
+        0.000470442306658688,
+        0.000492432151317784,
+        0.0004944570669068221
+      ],
+      "unseen": [
+        0.011962890625,
+        0.011962890625
+      ],
+      "action_flips": 1
+    },
+    {
+      "horizon": 3,
+      "width": 0.4,
+      "noise": 0.0,
+      "truth": "nominal",
+      "starts": 4096,
+      "fixed": 4.895767335879383,
+      "ordinary": 4.8956843566786175,
+      "anticipatory": 4.895683959962655,
+      "delta": 3.9671596220227913e-07,
+      "ci95": null,
+      "wins": 1,
+      "losses": 0,
+      "ties": 4095,
+      "material_wins": 1,
+      "material_losses": 0,
+      "wins_vs_fixed": 66,
+      "oracle_regret": [
+        0.000730511753250793,
+        0.0006475325524850145,
+        0.0006471358365228122
+      ],
+      "unseen": [
+        0.0,
+        0.0
+      ],
+      "action_flips": 1
+    },
+    {
+      "horizon": 3,
+      "width": 0.4,
+      "noise": 0.0,
+      "truth": "strong_mixed",
+      "starts": 4096,
+      "fixed": 4.707900583415872,
+      "ordinary": 4.707246893296272,
+      "anticipatory": 4.707242785888544,
+      "delta": 4.107407727354932e-06,
+      "ci95": null,
+      "wins": 1,
+      "losses": 0,
+      "ties": 4095,
+      "material_wins": 1,
+      "material_losses": 0,
+      "wins_vs_fixed": 34,
+      "oracle_regret": [
+        0.028598717029812464,
+        0.027945026910213094,
+        0.02794091950248574
+      ],
+      "unseen": [
+        0.40283203125,
+        0.40283203125
+      ],
+      "action_flips": 1
+    },
+    {
+      "horizon": 3,
+      "width": 0.4,
+      "noise": 0.3,
+      "truth": "mixed",
+      "starts": 4096,
+      "fixed": 4.863690157843348,
+      "ordinary": 4.863700798552399,
+      "anticipatory": 4.863700798552399,
+      "delta": 0.0,
+      "ci95": null,
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "material_wins": 0,
+      "material_losses": 0,
+      "wins_vs_fixed": 13,
+      "oracle_regret": [
+        0.000470442306658688,
+        0.0004810830157091052,
+        0.0004810830157091052
+      ],
+      "unseen": [
+        0.0017944335937500016,
+        0.0017944335937500016
+      ],
+      "action_flips": 0
+    },
+    {
+      "horizon": 3,
+      "width": 0.4,
+      "noise": 0.3,
+      "truth": "nominal",
+      "starts": 4096,
+      "fixed": 4.895767335879383,
+      "ordinary": 4.895726441317517,
+      "anticipatory": 4.895726441317517,
+      "delta": 0.0,
+      "ci95": null,
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "material_wins": 0,
+      "material_losses": 0,
+      "wins_vs_fixed": 65,
+      "oracle_regret": [
+        0.000730511753250793,
+        0.0006896171913846456,
+        0.0006896171913846456
+      ],
+      "unseen": [
+        0.0,
+        0.0
+      ],
+      "action_flips": 0
+    },
+    {
+      "horizon": 3,
+      "width": 0.4,
+      "noise": 0.3,
+      "truth": "strong_mixed",
+      "starts": 4096,
+      "fixed": 4.707900583415872,
+      "ordinary": 4.707628572436221,
+      "anticipatory": 4.707628572436221,
+      "delta": 0.0,
+      "ci95": null,
+      "wins": 0,
+      "losses": 0,
+      "ties": 4096,
+      "material_wins": 0,
+      "material_losses": 0,
+      "wins_vs_fixed": 33,
+      "oracle_regret": [
+        0.028598717029812464,
+        0.028326706050161767,
+        0.028326706050161767
+      ],
+      "unseen": [
+        0.06042480468750159,
+        0.06042480468750159
+      ],
+      "action_flips": 0
+    },
+    {
+      "horizon": 5,
+      "width": 0.1,
+      "noise": 0.0,
+      "truth": "mixed",
+      "starts": 4096,
+      "fixed": 5.063438384760383,
+      "ordinary": 5.063379336965085,
+      "anticipatory": 5.063371524322459,
+      "delta": 7.812642625338985e-06,
+      "ci95": null,
+      "wins": 10,
+      "losses": 6,
+      "ties": 4080,
+      "material_wins": 9,
+      "material_losses": 6,
+      "wins_vs_fixed": 209,
+      "oracle_regret": [
+        0.002403157238258883,
+        0.002344109442959922,
+        0.0023362968003345828
+      ],
+      "unseen": [
+        0.05078125,
+        0.05078125
+      ],
+      "action_flips": 16
+    },
+    {
+      "horizon": 5,
+      "width": 0.1,
+      "noise": 0.0,
+      "truth": "nominal",
+      "starts": 4096,
+      "fixed": 5.099976365819376,
+      "ordinary": 5.098486417675894,
+      "anticipatory": 5.098475767387293,
+      "delta": 1.0650288600925652e-05,
+      "ci95": null,
+      "wins": 16,
+      "losses": 0,
+      "ties": 4080,
+      "material_wins": 11,
+      "material_losses": 0,
+      "wins_vs_fixed": 656,
+      "oracle_regret": [
+        0.003218158931989834,
+        0.0017282107885070411,
+        0.001717560499906115
+      ],
+      "unseen": [
+        0.0,
+        0.0
+      ],
+      "action_flips": 16
+    },
+    {
+      "horizon": 5,
+      "width": 0.1,
+      "noise": 0.0,
+      "truth": "strong_mixed",
+      "starts": 4096,
+      "fixed": 5.058667047544953,
+      "ordinary": 5.0585176696498575,
+      "anticipatory": 5.058434121218879,
+      "delta": 8.354843097956906e-05,
+      "ci95": null,
+      "wins": 12,
+      "losses": 4,
+      "ties": 4080,
+      "material_wins": 12,
+      "material_losses": 4,
+      "wins_vs_fixed": 28,
+      "oracle_regret": [
+        0.128760860729405,
+        0.12861148283430995,
+        0.1285279344033305
+      ],
+      "unseen": [
+        0.907470703125,
+        0.9072265625
+      ],
+      "action_flips": 16
+    },
+    {
+      "horizon": 5,
+      "width": 0.1,
+      "noise": 0.3,
+      "truth": "mixed",
+      "starts": 4096,
+      "fixed": 5.063438384760383,
+      "ordinary": 5.063412845109513,
+      "anticipatory": 5.063412619502378,
+      "delta": 2.256071341573989e-07,
+      "ci95": null,
+      "wins": 5,
+      "losses": 5,
+      "ties": 4086,
+      "material_wins": 5,
+      "material_losses": 4,
+      "wins_vs_fixed": 229,
+      "oracle_regret": [
+        0.002403157238258883,
+        0.002377617587387968,
+        0.0023773919802538112
+      ],
+      "unseen": [
+        0.006188964843749985,
+        0.006188964843749985
+      ],
+      "action_flips": 10
+    },
+    {
+      "horizon": 5,
+      "width": 0.1,
+      "noise": 0.3,
+      "truth": "nominal",
+      "starts": 4096,
+      "fixed": 5.099976365819376,
+      "ordinary": 5.099227005177796,
+      "anticipatory": 5.099222466771293,
+      "delta": 4.538406502798067e-06,
+      "ci95": null,
+      "wins": 10,
+      "losses": 0,
+      "ties": 4086,
+      "material_wins": 5,
+      "material_losses": 0,
+      "wins_vs_fixed": 650,
+      "oracle_regret": [
+        0.003218158931989834,
+        0.0024687982904092126,
+        0.002464259883906414
+      ],
+      "unseen": [
+        0.0,
+        0.0
+      ],
+      "action_flips": 10
+    },
+    {
+      "horizon": 5,
+      "width": 0.1,
+      "noise": 0.3,
+      "truth": "strong_mixed",
+      "starts": 4096,
+      "fixed": 5.058667047544953,
+      "ordinary": 5.0563566363455195,
+      "anticipatory": 5.056343918903101,
+      "delta": 1.2717442417950562e-05,
+      "ci95": null,
+      "wins": 5,
+      "losses": 5,
+      "ties": 4086,
+      "material_wins": 4,
+      "material_losses": 4,
+      "wins_vs_fixed": 341,
+      "oracle_regret": [
+        0.128760860729405,
+        0.12645044952997175,
+        0.1264377320875538
+      ],
+      "unseen": [
+        0.5947753906249826,
+        0.5942260742187327
+      ],
+      "action_flips": 10
+    },
+    {
+      "horizon": 5,
+      "width": 0.4,
+      "noise": 0.0,
+      "truth": "mixed",
+      "starts": 4096,
+      "fixed": 5.063438384760383,
+      "ordinary": 5.0632870053047565,
+      "anticipatory": 5.063280100028031,
+      "delta": 6.9052767255402375e-06,
+      "ci95": null,
+      "wins": 2,
+      "losses": 1,
+      "ties": 4093,
+      "material_wins": 2,
+      "material_losses": 1,
+      "wins_vs_fixed": 90,
+      "oracle_regret": [
+        0.002403157238258883,
+        0.002251777782632128,
+        0.002244872505906587
+      ],
+      "unseen": [
+        0.0126953125,
+        0.0126953125
+      ],
+      "action_flips": 3
+    },
+    {
+      "horizon": 5,
+      "width": 0.4,
+      "noise": 0.0,
+      "truth": "nominal",
+      "starts": 4096,
+      "fixed": 5.099976365819376,
+      "ordinary": 5.099556969586577,
+      "anticipatory": 5.0995562111050265,
+      "delta": 7.584815510119475e-07,
+      "ci95": null,
+      "wins": 3,
+      "losses": 0,
+      "ties": 4093,
+      "material_wins": 1,
+      "material_losses": 0,
+      "wins_vs_fixed": 179,
+      "oracle_regret": [
+        0.003218158931989834,
+        0.002798762699189849,
+        0.0027980042176388373
+      ],
+      "unseen": [
+        0.0,
+        0.0
+      ],
+      "action_flips": 3
+    },
+    {
+      "horizon": 5,
+      "width": 0.4,
+      "noise": 0.0,
+      "truth": "strong_mixed",
+      "starts": 4096,
+      "fixed": 5.058667047544953,
+      "ordinary": 5.0538618174171965,
+      "anticipatory": 5.05380558931086,
+      "delta": 5.622810633548525e-05,
+      "ci95": null,
+      "wins": 2,
+      "losses": 1,
+      "ties": 4093,
+      "material_wins": 2,
+      "material_losses": 0,
+      "wins_vs_fixed": 121,
+      "oracle_regret": [
+        0.128760860729405,
+        0.12395563060164809,
+        0.12389940249531259
+      ],
+      "unseen": [
+        0.4013671875,
+        0.40087890625
+      ],
+      "action_flips": 3
+    },
+    {
+      "horizon": 5,
+      "width": 0.4,
+      "noise": 0.3,
+      "truth": "mixed",
+      "starts": 4096,
+      "fixed": 5.063438384760383,
+      "ordinary": 5.0633279373499995,
+      "anticipatory": 5.0633244141312375,
+      "delta": 3.5232187619992246e-06,
+      "ci95": [
+        0.0,
+        1.0569656285997674e-05
+      ],
+      "wins": 1,
+      "losses": 0,
+      "ties": 4095,
+      "material_wins": 1,
+      "material_losses": 0,
+      "wins_vs_fixed": 95,
+      "oracle_regret": [
+        0.002403157238258883,
+        0.0022927098278751174,
+        0.0022891866091131175
+      ],
+      "unseen": [
+        0.001904296875000002,
+        0.001904296875000002
+      ],
+      "action_flips": 1
+    },
+    {
+      "horizon": 5,
+      "width": 0.4,
+      "noise": 0.3,
+      "truth": "nominal",
+      "starts": 4096,
+      "fixed": 5.099976365819376,
+      "ordinary": 5.099771620601967,
+      "anticipatory": 5.099771352653319,
+      "delta": 2.6794864778416317e-07,
+      "ci95": [
+        0.0,
+        8.038459433524895e-07
+      ],
+      "wins": 1,
+      "losses": 0,
+      "ties": 4095,
+      "material_wins": 1,
+      "material_losses": 0,
+      "wins_vs_fixed": 177,
+      "oracle_regret": [
+        0.003218158931989834,
+        0.003013413714579615,
+        0.0030131457659318306
+      ],
+      "unseen": [
+        0.0,
+        0.0
+      ],
+      "action_flips": 1
+    },
+    {
+      "horizon": 5,
+      "width": 0.4,
+      "noise": 0.3,
+      "truth": "strong_mixed",
+      "starts": 4096,
+      "fixed": 5.058667047544953,
+      "ordinary": 5.055799821795965,
+      "anticipatory": 5.055779232781722,
+      "delta": 2.0589014242540445e-05,
+      "ci95": [
+        0.0,
+        6.176704272762133e-05
+      ],
+      "wins": 1,
+      "losses": 0,
+      "ties": 4095,
+      "material_wins": 1,
+      "material_losses": 0,
+      "wins_vs_fixed": 119,
+      "oracle_regret": [
+        0.128760860729405,
+        0.12589363498041747,
+        0.12587304596617493
+      ],
+      "unseen": [
+        0.06020507812500158,
+        0.06016845703125158
+      ],
+      "action_flips": 1
+    },
+    {
+      "horizon": 7,
+      "width": 0.1,
+      "noise": 0.0,
+      "truth": "mixed",
+      "starts": 4096,
+      "fixed": 5.004891591269994,
+      "ordinary": 5.0046801785121815,
+      "anticipatory": 5.004761637421133,
+      "delta": -8.14589089515177e-05,
+      "ci95": null,
+      "wins": 22,
+      "losses": 33,
+      "ties": 4041,
+      "material_wins": 22,
+      "material_losses": 32,
+      "wins_vs_fixed": 550,
+      "oracle_regret": [
+        0.010308026628427272,
+        0.010096613870614113,
+        0.010178072779565632
+      ],
+      "unseen": [
+        0.050537109375,
+        0.050537109375
+      ],
+      "action_flips": 55
+    },
+    {
+      "horizon": 7,
+      "width": 0.1,
+      "noise": 0.0,
+      "truth": "nominal",
+      "starts": 4096,
+      "fixed": 5.024680193470884,
+      "ordinary": 5.016625223845512,
+      "anticipatory": 5.016558433207136,
+      "delta": 6.679063837704681e-05,
+      "ci95": null,
+      "wins": 55,
+      "losses": 0,
+      "ties": 4041,
+      "material_wins": 46,
+      "material_losses": 0,
+      "wins_vs_fixed": 1218,
+      "oracle_regret": [
+        0.012173533951044369,
+        0.004118564325672987,
+        0.004051773687295939
+      ],
+      "unseen": [
+        0.0,
+        0.0
+      ],
+      "action_flips": 55
+    },
+    {
+      "horizon": 7,
+      "width": 0.1,
+      "noise": 0.0,
+      "truth": "strong_mixed",
+      "starts": 4096,
+      "fixed": 5.476830308088752,
+      "ordinary": 5.476264727335731,
+      "anticipatory": 5.476278646385072,
+      "delta": -1.3919049341562954e-05,
+      "ci95": null,
+      "wins": 30,
+      "losses": 25,
+      "ties": 4041,
+      "material_wins": 30,
+      "material_losses": 23,
+      "wins_vs_fixed": 76,
+      "oracle_regret": [
+        0.4121391759879299,
+        0.4115735952349077,
+        0.4115875142842492
+      ],
+      "unseen": [
+        0.906982421875,
+        0.90625
+      ],
+      "action_flips": 55
+    },
+    {
+      "horizon": 7,
+      "width": 0.1,
+      "noise": 0.3,
+      "truth": "mixed",
+      "starts": 4096,
+      "fixed": 5.004891591269994,
+      "ordinary": 5.0045882419140355,
+      "anticipatory": 5.004589286136433,
+      "delta": -1.0442223972391588e-06,
+      "ci95": null,
+      "wins": 12,
+      "losses": 11,
+      "ties": 4073,
+      "material_wins": 11,
+      "material_losses": 10,
+      "wins_vs_fixed": 545,
+      "oracle_regret": [
+        0.010308026628427272,
+        0.010004677272469256,
+        0.0100057214948665
+      ],
+      "unseen": [
+        0.006335449218749983,
+        0.006335449218749983
+      ],
+      "action_flips": 23
+    },
+    {
+      "horizon": 7,
+      "width": 0.1,
+      "noise": 0.3,
+      "truth": "nominal",
+      "starts": 4096,
+      "fixed": 5.024680193470884,
+      "ordinary": 5.020507265504396,
+      "anticipatory": 5.020489041735306,
+      "delta": 1.8223769089849184e-05,
+      "ci95": null,
+      "wins": 23,
+      "losses": 0,
+      "ties": 4073,
+      "material_wins": 19,
+      "material_losses": 0,
+      "wins_vs_fixed": 1193,
+      "oracle_regret": [
+        0.012173533951044369,
+        0.008000605984556828,
+        0.00798238221546698
+      ],
+      "unseen": [
+        0.0,
+        0.0
+      ],
+      "action_flips": 23
+    },
+    {
+      "horizon": 7,
+      "width": 0.1,
+      "noise": 0.3,
+      "truth": "strong_mixed",
+      "starts": 4096,
+      "fixed": 5.476830308088752,
+      "ordinary": 5.467738807779498,
+      "anticipatory": 5.4675773135669825,
+      "delta": 0.0001614942125155321,
+      "ci95": null,
+      "wins": 18,
+      "losses": 5,
+      "ties": 4073,
+      "material_wins": 18,
+      "material_losses": 5,
+      "wins_vs_fixed": 813,
+      "oracle_regret": [
+        0.4121391759879299,
+        0.40304767567867483,
+        0.40288618146615923
+      ],
+      "unseen": [
+        0.593493652343733,
+        0.5926025390624831
+      ],
+      "action_flips": 23
+    },
+    {
+      "horizon": 7,
+      "width": 0.4,
+      "noise": 0.0,
+      "truth": "mixed",
+      "starts": 4096,
+      "fixed": 5.004891591269994,
+      "ordinary": 5.0046157955418415,
+      "anticipatory": 5.004626740242347,
+      "delta": -1.0944700506076697e-05,
+      "ci95": null,
+      "wins": 13,
+      "losses": 11,
+      "ties": 4072,
+      "material_wins": 11,
+      "material_losses": 11,
+      "wins_vs_fixed": 168,
+      "oracle_regret": [
+        0.010308026628427272,
+        0.010032230900274998,
+        0.010043175600781067
+      ],
+      "unseen": [
+        0.011474609375,
+        0.011474609375
+      ],
+      "action_flips": 24
+    },
+    {
+      "horizon": 7,
+      "width": 0.4,
+      "noise": 0.0,
+      "truth": "nominal",
+      "starts": 4096,
+      "fixed": 5.024680193470884,
+      "ordinary": 5.0225132606486556,
+      "anticipatory": 5.022477044107857,
+      "delta": 3.621654079968491e-05,
+      "ci95": null,
+      "wins": 24,
+      "losses": 0,
+      "ties": 4072,
+      "material_wins": 18,
+      "material_losses": 0,
+      "wins_vs_fixed": 332,
+      "oracle_regret": [
+        0.012173533951044369,
+        0.010006601128816994,
+        0.00997038458801731
+      ],
+      "unseen": [
+        0.0,
+        0.0
+      ],
+      "action_flips": 24
+    },
+    {
+      "horizon": 7,
+      "width": 0.4,
+      "noise": 0.0,
+      "truth": "strong_mixed",
+      "starts": 4096,
+      "fixed": 5.476830308088752,
+      "ordinary": 5.4623773057027805,
+      "anticipatory": 5.461869151142469,
+      "delta": 0.0005081545603118252,
+      "ci95": null,
+      "wins": 23,
+      "losses": 1,
+      "ties": 4072,
+      "material_wins": 22,
+      "material_losses": 1,
+      "wins_vs_fixed": 248,
+      "oracle_regret": [
+        0.4121391759879299,
+        0.39768617360195724,
+        0.3971780190416454
+      ],
+      "unseen": [
+        0.3984375,
+        0.3974609375
+      ],
+      "action_flips": 24
+    },
+    {
+      "horizon": 7,
+      "width": 0.4,
+      "noise": 0.3,
+      "truth": "mixed",
+      "starts": 4096,
+      "fixed": 5.004891591269994,
+      "ordinary": 5.004863872366595,
+      "anticipatory": 5.004867327294152,
+      "delta": -3.4549275574648717e-06,
+      "ci95": null,
+      "wins": 4,
+      "losses": 5,
+      "ties": 4087,
+      "material_wins": 4,
+      "material_losses": 4,
+      "wins_vs_fixed": 140,
+      "oracle_regret": [
+        0.010308026628427272,
+        0.010280307725028083,
+        0.010283762652585545
+      ],
+      "unseen": [
+        0.0017211914062500015,
+        0.0017211914062500015
+      ],
+      "action_flips": 9
+    },
+    {
+      "horizon": 7,
+      "width": 0.4,
+      "noise": 0.3,
+      "truth": "nominal",
+      "starts": 4096,
+      "fixed": 5.024680193470884,
+      "ordinary": 5.02362541517126,
+      "anticipatory": 5.0236155268391975,
+      "delta": 9.888332062766374e-06,
+      "ci95": null,
+      "wins": 9,
+      "losses": 0,
+      "ties": 4087,
+      "material_wins": 7,
+      "material_losses": 0,
+      "wins_vs_fixed": 319,
+      "oracle_regret": [
+        0.012173533951044369,
+        0.01111875565142039,
+        0.011108867319357625
+      ],
+      "unseen": [
+        0.0,
+        0.0
+      ],
+      "action_flips": 9
+    },
+    {
+      "horizon": 7,
+      "width": 0.4,
+      "noise": 0.3,
+      "truth": "strong_mixed",
+      "starts": 4096,
+      "fixed": 5.476830308088752,
+      "ordinary": 5.469445713181694,
+      "anticipatory": 5.469312292883305,
+      "delta": 0.00013342029838903834,
+      "ci95": null,
+      "wins": 8,
+      "losses": 1,
+      "ties": 4087,
+      "material_wins": 8,
+      "material_losses": 1,
+      "wins_vs_fixed": 200,
+      "oracle_regret": [
+        0.4121391759879299,
+        0.4047545810808713,
+        0.40462116078248217
+      ],
+      "unseen": [
+        0.059765625000001564,
+        0.05972900390625156
+      ],
+      "action_flips": 9
+    }
+  ]
+}
