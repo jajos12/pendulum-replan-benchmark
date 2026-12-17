@@ -1,0 +1,23 @@
+{
+  "1": {
+    "better_mass": 1525,
+    "step_gain": -3005,
+    "switch_mass": 2960,
+    "timeout_transition_mass": 865,
+    "worse_mass": 1435
+  },
+  "2": {
+    "better_mass": 2575,
+    "step_gain": 74615,
+    "switch_mass": 2845,
+    "timeout_transition_mass": 0,
+    "worse_mass": 270
+  },
+  "3": {
+    "better_mass": 60,
+    "step_gain": -705,
+    "switch_mass": 105,
+    "timeout_transition_mass": 0,
+    "worse_mass": 45
+  }
+}

@@ -1,0 +1,10 @@
+carl-bench==1.1.1
+gymnasium==0.29.1
+ConfigSpace==1.2.1
+farama-notifications==0.0.6
+more-itertools==11.2.1
+numpy==2.3.5
+scipy==1.17.0
+pygame==2.6.1
+cloudpickle==3.1.2
+typing_extensions==4.16.0

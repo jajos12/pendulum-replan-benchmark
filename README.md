@@ -6,6 +6,10 @@ A reproducible, CPU-only pendulum benchmark that separates **the benefit of repl
 
 The [scaled study](SCALE_REPORT.md) compares the three policies over 4,096 starts and 196,608 matched cases, varying horizon, observation noise, and friction mismatch. At its primary setting, the anticipatory policy won in 177 nominal starts against a fixed plan but only one against the matched replanning baseline. The small original study is retained below.
 
+## Related study: MountainCar/CARL
+
+The [MountainCar/CARL checkpoint](studies/mountaincar-carl/README.md) is a separate CPU-only experiment. Under one tested dynamics shift, using the velocity reading shortened the average capped episode but reduced the fraction finishing within 200 steps. It includes the native simulator audit, code, and reproducible results.
+
 ## Result
 
 At the primary sensor resolution (**0.25 rad/s**, 1,024 paired starts):

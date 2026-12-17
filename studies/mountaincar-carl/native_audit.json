@@ -1,0 +1,301 @@
+{
+  "averages": {
+    "dev": {
+      "blind": 116.9375,
+      "blind_ok": 1.0,
+      "flips_down": 0.0,
+      "flips_up": 0.0,
+      "harm_seen": 0.0,
+      "sensor": 112.89275,
+      "sensor_ok": 1.0,
+      "unseen": 0.0
+    },
+    "inner": {
+      "blind": 118.7925,
+      "blind_ok": 0.9975,
+      "flips_down": 0.0,
+      "flips_up": 0.0,
+      "harm_seen": 0.0,
+      "sensor": 119.2535,
+      "sensor_ok": 0.9975,
+      "unseen": 0.019875
+    },
+    "joint": {
+      "blind": 124.535,
+      "blind_ok": 0.995,
+      "flips_down": 0.0,
+      "flips_up": 0.0,
+      "harm_seen": 0.0,
+      "sensor": 124.013125,
+      "sensor_ok": 0.995,
+      "unseen": 0.171125
+    },
+    "outer": {
+      "blind": 121.8825,
+      "blind_ok": 0.9575,
+      "flips_down": 0.021625,
+      "flips_up": 0.0,
+      "harm_seen": 0.021625,
+      "sensor": 120.109875,
+      "sensor_ok": 0.935875,
+      "unseen": 0.169375
+    }
+  },
+  "contexts": {
+    "dev": [
+      {
+        "blind": 97.56,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.001,
+        "gravity": 0.001875,
+        "harm_seen": 0.0,
+        "sensor": 93.2415,
+        "sensor_ok": 1.0,
+        "unseen": 0.0
+      },
+      {
+        "blind": 134.18,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.001,
+        "gravity": 0.003125,
+        "harm_seen": 0.0,
+        "sensor": 131.3295,
+        "sensor_ok": 1.0,
+        "unseen": 0.0
+      },
+      {
+        "blind": 150.52,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.00075,
+        "gravity": 0.0025,
+        "harm_seen": 0.0,
+        "sensor": 145.13,
+        "sensor_ok": 1.0,
+        "unseen": 0.0
+      },
+      {
+        "blind": 85.49,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.00125,
+        "gravity": 0.0025,
+        "harm_seen": 0.0,
+        "sensor": 81.87,
+        "sensor_ok": 1.0,
+        "unseen": 0.0
+      }
+    ],
+    "inner": [
+      {
+        "blind": 95.03,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.001,
+        "gravity": 0.002125,
+        "harm_seen": 0.0,
+        "sensor": 94.5395,
+        "sensor_ok": 1.0,
+        "unseen": 0.0195
+      },
+      {
+        "blind": 140.06,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.001,
+        "gravity": 0.002875,
+        "harm_seen": 0.0,
+        "sensor": 138.464,
+        "sensor_ok": 1.0,
+        "unseen": 0.0195
+      },
+      {
+        "blind": 149.03,
+        "blind_ok": 0.99,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.000875,
+        "gravity": 0.0025,
+        "harm_seen": 0.0,
+        "sensor": 144.3675,
+        "sensor_ok": 0.99,
+        "unseen": 0.0195
+      },
+      {
+        "blind": 91.05,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.001125,
+        "gravity": 0.0025,
+        "harm_seen": 0.0,
+        "sensor": 99.643,
+        "sensor_ok": 1.0,
+        "unseen": 0.021
+      }
+    ],
+    "joint": [
+      {
+        "blind": 140.45,
+        "blind_ok": 0.98,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.00075,
+        "gravity": 0.001875,
+        "harm_seen": 0.0,
+        "sensor": 131.672,
+        "sensor_ok": 0.98,
+        "unseen": 0.2275
+      },
+      {
+        "blind": 153.1,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.00075,
+        "gravity": 0.003125,
+        "harm_seen": 0.0,
+        "sensor": 158.619,
+        "sensor_ok": 1.0,
+        "unseen": 0.121
+      },
+      {
+        "blind": 95.21,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.00125,
+        "gravity": 0.001875,
+        "harm_seen": 0.0,
+        "sensor": 90.691,
+        "sensor_ok": 1.0,
+        "unseen": 0.121
+      },
+      {
+        "blind": 109.38,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.00125,
+        "gravity": 0.003125,
+        "harm_seen": 0.0,
+        "sensor": 115.0705,
+        "sensor_ok": 1.0,
+        "unseen": 0.215
+      }
+    ],
+    "outer": [
+      {
+        "blind": 105.01,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.001,
+        "gravity": 0.001625,
+        "harm_seen": 0.0,
+        "sensor": 98.8175,
+        "sensor_ok": 1.0,
+        "unseen": 0.0075
+      },
+      {
+        "blind": 129.53,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.001,
+        "gravity": 0.003375,
+        "harm_seen": 0.0,
+        "sensor": 126.751,
+        "sensor_ok": 1.0,
+        "unseen": 0.006
+      },
+      {
+        "blind": 168.35,
+        "blind_ok": 0.83,
+        "flips_down": 0.0865,
+        "flips_up": 0.0,
+        "force": 0.000625,
+        "gravity": 0.0025,
+        "harm_seen": 0.0865,
+        "sensor": 173.354,
+        "sensor_ok": 0.7435,
+        "unseen": 0.332
+      },
+      {
+        "blind": 84.64,
+        "blind_ok": 1.0,
+        "flips_down": 0.0,
+        "flips_up": 0.0,
+        "force": 0.001375,
+        "gravity": 0.0025,
+        "harm_seen": 0.0,
+        "sensor": 81.517,
+        "sensor_ok": 1.0,
+        "unseen": 0.332
+      }
+    ]
+  },
+  "information": {
+    "default_observation_context_keys": [
+      "force",
+      "goal_position",
+      "goal_velocity",
+      "gravity"
+    ],
+    "iid_cycle_match_rate": 0.20703125,
+    "iid_first_12_evaluator_only": [
+      1,
+      0,
+      0,
+      3,
+      3,
+      0,
+      3,
+      1,
+      3,
+      2,
+      1,
+      1
+    ],
+    "iid_repeated_seed_unique_public_resets": 1,
+    "iid_sequence_sha256": "557612237c1a0287b27c4e696832bc172d36114c6cf4de9395523a655268efce",
+    "masked_raw_info_keys_reset_and_step": [
+      "context_id"
+    ],
+    "seed_1_carl_reset_x": -0.4099072515964508,
+    "seed_1_std_gym_reset_x": -0.4976356625556946,
+    "stock_context_order": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3,
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "parity_branch_count": 3200,
+  "versions": {
+    "ConfigSpace": "1.2.1",
+    "carl-bench": "1.1.1",
+    "farama-notifications": "0.0.6",
+    "gymnasium": "0.29.1",
+    "more-itertools": "11.2.1",
+    "numpy": "2.3.5",
+    "pygame": "2.6.1",
+    "scipy": "1.17.0"
+  }
+}
